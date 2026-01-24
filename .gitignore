@@ -1,0 +1,57 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors/IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python tooling
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node tooling
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# PowerShell
+*.ps1.bak
+*.psd1.bak
+*.psm1.bak
+
+# Logs/artifacts
+logs/
+*.log
+*.tmp
+*.bak
+*.zip
+*.tar.gz
+
+# Secrets
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+*.cer
+secrets.*
+.env
+.env.*

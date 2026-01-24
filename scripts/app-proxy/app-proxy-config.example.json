@@ -1,0 +1,12 @@
+{
+  "externalUrl": "https://unifi-admin.example.com",
+  "internalUrl": "https://unifi-controller.example.com:8443",
+  "preAuthentication": "AzureActiveDirectory",
+  "translateUrlsInHeaders": false,
+  "translateUrlsInBody": false,
+  "conditionalAccess": {
+    "requireMfa": true,
+    "allowedGroup": "EntraGroup-UniFi-Admins (placeholder)",
+    "notes": "Add trusted location / compliant device controls as required"
+  }
+}
