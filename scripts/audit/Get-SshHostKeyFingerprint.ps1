@@ -1,4 +1,3 @@
-\
 <#
 .SYNOPSIS
   Retrieves SSH host key fingerprints for audit (redacted template).

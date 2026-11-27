@@ -1,4 +1,3 @@
-\
 <#
 .SYNOPSIS
   UniFi controller reachability checks (redacted template).
@@ -22,15 +21,15 @@ param(
 $ErrorActionPreference = "Stop"
 
 function Test-TcpPort {
-  param([string]$Host, [int]$Port)
+  param([string]$TargetHost, [int]$Port)
   try {
-    $r = Test-NetConnection -ComputerName $Host -Port $Port -WarningAction SilentlyContinue
-    [pscustomobject]@{ Host=$Host; Port=$Port; TcpTestSucceeded=$r.TcpTestSucceeded; RemoteAddress=$r.RemoteAddress }
+    $r = Test-NetConnection -ComputerName $TargetHost -Port $Port -WarningAction SilentlyContinue
+    [pscustomobject]@{ Host=$TargetHost; Port=$Port; TcpTestSucceeded=$r.TcpTestSucceeded; RemoteAddress=$r.RemoteAddress }
   } catch {
-    [pscustomobject]@{ Host=$Host; Port=$Port; TcpTestSucceeded=$false; RemoteAddress=$null }
+    [pscustomobject]@{ Host=$TargetHost; Port=$Port; TcpTestSucceeded=$false; RemoteAddress=$null }
   }
 }
 
 "== UniFi Health Check =="
-Test-TcpPort -Host $Hostname -Port $AdminPort
-Test-TcpPort -Host $Hostname -Port $InformPort
+Test-TcpPort -TargetHost $Hostname -Port $AdminPort
+Test-TcpPort -TargetHost $Hostname -Port $InformPort

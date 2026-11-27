@@ -1,4 +1,3 @@
-\
 <#
 .SYNOPSIS
   NSG rule template for UniFi ports (redacted).

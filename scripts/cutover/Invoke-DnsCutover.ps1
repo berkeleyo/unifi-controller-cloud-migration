@@ -1,4 +1,3 @@
-\
 <#
 .SYNOPSIS
   DNS cutover planning helper (redacted).
